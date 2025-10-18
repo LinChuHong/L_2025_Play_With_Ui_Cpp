@@ -1,0 +1,9 @@
+C:/Users/chuhong/OneDrive/Documents/QtDesignStudio/untitled/build/CMakeFiles/untitled.dir
+C:/Users/chuhong/OneDrive/Documents/QtDesignStudio/untitled/build/CMakeFiles/edit_cache.dir
+C:/Users/chuhong/OneDrive/Documents/QtDesignStudio/untitled/build/CMakeFiles/rebuild_cache.dir
+C:/Users/chuhong/OneDrive/Documents/QtDesignStudio/untitled/build/CMakeFiles/list_install_components.dir
+C:/Users/chuhong/OneDrive/Documents/QtDesignStudio/untitled/build/CMakeFiles/install.dir
+C:/Users/chuhong/OneDrive/Documents/QtDesignStudio/untitled/build/CMakeFiles/install/local.dir
+C:/Users/chuhong/OneDrive/Documents/QtDesignStudio/untitled/build/CMakeFiles/install/strip.dir
+C:/Users/chuhong/OneDrive/Documents/QtDesignStudio/untitled/build/CMakeFiles/untitled_autogen_timestamp_deps.dir
+C:/Users/chuhong/OneDrive/Documents/QtDesignStudio/untitled/build/CMakeFiles/untitled_autogen.dir
